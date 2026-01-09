@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>義大利麵專區｜點餐系統</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>文化小吃部｜義大利麵菜單</h1>
+  <p>地址：臺北市11114陽明山華岡路55號 ｜ 電話：23334445</p>
+</header>
+
+<!-- 滿版橫幅 -->
+<section class="banner">
+  <img src="banner.png" alt="義大利麵橫幅">
+</section>
+
+<main class="main">
+
+  <section class="menu">
+    <h2>今日菜單</h2>
+
+    <div class="menu-grid">
+
+      <div class="card">
+        <img src="white_sauce_pasta.png" alt="白醬培根義大利麵">
+        <h3>白醬培根義大利麵</h3>
+        <span>NT$200</span>
+        <button onclick="add('白醬培根義大利麵',200)">加入</button>
+      </div>
+
+      <div class="card">
+        <img src="tomato_pasta.png" alt="紅醬番茄義大利麵">
+        <h3>紅醬番茄義大利麵</h3>
+        <span>NT$180</span>
+        <button onclick="add('紅醬番茄義大利麵',180)">加入</button>
+      </div>
+
+      <div class="card">
+        <img src="meat_pasta.png" alt="肉醬義大利麵">
+        <h3>肉醬義大利麵</h3>
+        <span>NT$180</span>
+        <button onclick="add('肉醬義大利麵',180)">加入</button>
+      </div>
+
+      <div class="card">
+        <img src="clam_pesto_pasta.png" alt="青醬蛤蜊義大利麵">
+        <h3>青醬蛤蜊義大利麵</h3>
+        <span>NT$235</span>
+        <button onclick="add('青醬蛤蜊義大利麵',235)">加入</button>
+      </div>
+
+      <div class="card">
+        <img src="seafood_risotto.png" alt="海鮮燉飯">
+        <h3>海鮮燉飯</h3>
+        <span>NT$250</span>
+        <button onclick="add('海鮮燉飯',250)">加入</button>
+      </div>
+
+    </div>
+  </section>
+
+  <aside class="cart">
+    <h2>購物車</h2>
+    <ul id="cart"></ul>
+    <p id="total">總金額：NT$0</p>
+  </aside>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
